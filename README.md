@@ -1,6 +1,6 @@
 # LIA-portfolio för Sphinxly AB - Vitaliia Sivakova
 
- https://bondarenkovita35-afk.github.io/vitaliia-locum-portfolio-2026/
+ https://bondarenkovita35-afk.github.io/Vitaliia_Sphinxly_Portfolio_Website/
 
 Ett svenskt ansökningspaket anpassat för Sphinxly ABs öppna intresseanmälan inom IT och systemutveckling.
 
