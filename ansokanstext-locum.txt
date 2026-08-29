@@ -1,0 +1,7 @@
+Jag söker LIA inom fullstack- eller backendutveckling under perioden 30 november 2026-23 april 2027. Jag studerar till Webbutvecklare .NET på Nackademin och arbetar med C#, ASP.NET Core, REST API, databaser, React, TypeScript, Git och Docker.
+
+Jag vill utvecklas hos Sphinxly i en samhällsnyttig organisation med höga krav på säkerhet, kvalitet och stabila verksamhetskritiska system. Mitt eget projekt True Sweden är en publicerad fullstackplattform med autentisering, order- och betalningsflöden via Stripe, administrationsfunktioner och en AI-baserad virtuell provning. Jag har även avslutat en RPA-utbildning med UiPath och har utbildningsstart för MLOps Engineer i augusti 2026.
+
+Portfolio/projekt: https://www.truesweden.co
+GitHub: https://github.com/bondarenkovita35-afk
+LinkedIn: https://www.linkedin.com/in/vitaliia-sivakova-865471187/
